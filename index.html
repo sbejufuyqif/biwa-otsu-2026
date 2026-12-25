@@ -42,11 +42,11 @@ a{color:var(--lake)}@media(prefers-color-scheme:dark){a{color:#8fd8dc}}
 .hero-art .wave2{animation:drift 11s ease-in-out infinite alternate-reverse}
 .hero-art .spark{animation:twinkle 4s ease-in-out infinite}
 .hero-art .spark.s2{animation-delay:1.3s}.hero-art .spark.s3{animation-delay:2.2s}
-/* bunny ears peeking from waves */
-.miffy-ears{position:absolute;right:6%;bottom:9%;width:104px;height:124px;z-index:2;pointer-events:none;
- transform-origin:50% 92%;animation:earSway 7s ease-in-out infinite alternate;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
-@keyframes earSway{from{transform:rotate(-2.5deg) translateY(4px)}to{transform:rotate(2.5deg) translateY(0)}}
-@media(max-width:520px){.miffy-ears{width:76px;height:92px;right:4%;bottom:11%}}
+/* bunny ears peeking from waves: long parallel ovals, plain white, black outline */
+.miffy-ears{position:absolute;right:6%;bottom:3.5%;width:96px;height:122px;z-index:1;pointer-events:none;
+ transform-origin:50% 96%;animation:earSway 7s ease-in-out infinite alternate}
+@keyframes earSway{from{transform:rotate(-1.2deg) translateY(2px)}to{transform:rotate(1.2deg) translateY(0)}}
+@media(max-width:520px){.miffy-ears{width:70px;height:90px;right:4%;bottom:4%}}
 .lang-switch{align-self:flex-start;display:inline-flex;align-items:center;gap:2px;background:rgba(7,48,74,.35);
  border:2px solid rgba(255,255,255,.75);border-radius:999px;padding:3px}
 .lang-switch button{margin:0;background:transparent;border:none;color:#fff;padding:6px 16px;min-height:38px;
@@ -83,7 +83,7 @@ section>*{max-width:920px;margin-left:auto;margin-right:auto}
 h2{font-size:clamp(1.55rem,5.5vw,2.1rem);font-weight:900;line-height:1.35;margin:0 auto 8px;
  display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 h2::before{content:"";flex:0 0 auto;width:30px;height:36px;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 52'%3E%3Cellipse cx='14' cy='24' rx='8' ry='22' fill='%23ffffff' stroke='%2307304a' stroke-width='4'/%3E%3Cellipse cx='30' cy='24' rx='8' ry='22' fill='%23ffffff' stroke='%2307304a' stroke-width='4'/%3E%3Cellipse cx='14' cy='26' rx='3.4' ry='14' fill='%23e4572e'/%3E%3Cellipse cx='30' cy='26' rx='3.4' ry='14' fill='%23f2c230'/%3E%3C/svg%3E") center/contain no-repeat}
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 60'%3E%3Cpath d='M8,58 L8,20 C8,10 11,3 15,3 C19,3 22,10 22,20 L22,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M26,58 L26,20 C26,10 29,3 33,3 C37,3 40,10 40,20 L40,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
 h2 .day{color:#fff;font-size:.8rem;font-weight:900;letter-spacing:.14em;background:var(--lake);
  border:2.5px solid #07304a;border-radius:999px;padding:5px 14px;box-shadow:3px 3px 0 rgba(7,48,74,.8)}
 #stay h2 .day{background:#d98a1f}#day2 h2 .day{background:#2a7fbf}#tickets h2 .day{background:#e4572e}
@@ -157,7 +157,7 @@ ul{margin:.4rem 0;padding-left:1.25rem}li{margin:.35rem 0}
 small{color:var(--muted)}
 footer{background:var(--band6);color:var(--muted);font-size:.92rem;text-align:center;padding:8px 20px 44px}
 footer::after{content:"";display:block;height:34px;margin:18px auto 0;max-width:240px;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 52'%3E%3Cellipse cx='14' cy='24' rx='8' ry='22' fill='%23ffffff' stroke='%2307304a' stroke-width='4'/%3E%3Cellipse cx='30' cy='24' rx='8' ry='22' fill='%23ffffff' stroke='%2307304a' stroke-width='4'/%3E%3Cellipse cx='14' cy='26' rx='3.4' ry='14' fill='%23e4572e'/%3E%3Cellipse cx='30' cy='26' rx='3.4' ry='14' fill='%23f2c230'/%3E%3C/svg%3E") center/auto 34px repeat-x}
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 60'%3E%3Cpath d='M8,58 L8,20 C8,10 11,3 15,3 C19,3 22,10 22,20 L22,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M26,58 L26,20 C26,10 29,3 33,3 C37,3 40,10 40,20 L40,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E") center/auto 34px repeat-x}
 .src li{word-break:break-word}.src a{text-decoration:none;border-bottom:2px dotted currentColor}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important}
@@ -167,12 +167,9 @@ footer::after{content:"";display:block;height:34px;margin:18px auto 0;max-width:
 </head>
 <body>
 <header class="hero">
-  <svg class="miffy-ears" aria-hidden="true" viewBox="0 0 88 104" focusable="false">
-    <ellipse cx="28" cy="50" rx="15" ry="46" fill="#ffffff" stroke="#0d3b4c" stroke-width="6"/>
-    <ellipse cx="60" cy="50" rx="15" ry="46" fill="#ffffff" stroke="#0d3b4c" stroke-width="6"/>
-    <ellipse cx="28" cy="54" rx="6" ry="30" fill="#e4572e"/>
-    <ellipse cx="60" cy="54" rx="6" ry="30" fill="#f2c230"/>
-    <circle cx="8" cy="96" r="5" fill="#2a7fbf"/><circle cx="80" cy="96" r="5" fill="#3f9a4d"/>
+  <svg class="miffy-ears" aria-hidden="true" viewBox="0 0 88 112" focusable="false">
+    <path d="M20,112 L20,36 C20,18 25,5 32,5 C39,5 44,18 44,36 L44,112 Z" fill="#ffffff" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M48,112 L48,36 C48,18 53,5 60,5 C67,5 72,18 72,36 L72,112 Z" fill="#ffffff" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
   </svg>
 
   <div class="lang-switch" role="group" aria-label="語言 / 言語" data-i18n-aria="langSwitchAria">
