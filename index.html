@@ -42,11 +42,11 @@ a{color:var(--lake)}@media(prefers-color-scheme:dark){a{color:#8fd8dc}}
 .hero-art .wave2{animation:drift 11s ease-in-out infinite alternate-reverse}
 .hero-art .spark{animation:twinkle 4s ease-in-out infinite}
 .hero-art .spark.s2{animation-delay:1.3s}.hero-art .spark.s3{animation-delay:2.2s}
-/* bunny ears peeking from waves: long parallel ovals, plain white, black outline */
-.miffy-ears{position:absolute;right:6%;bottom:3.5%;width:96px;height:122px;z-index:1;pointer-events:none;
+/* bunny head peeking from waves: round blank head, shorter wider ears (2:1), plain white, black outline, no face */
+.miffy-ears{position:absolute;right:6%;bottom:1.5%;width:112px;height:134px;z-index:1;pointer-events:none;
  transform-origin:50% 96%;animation:earSway 7s ease-in-out infinite alternate}
 @keyframes earSway{from{transform:rotate(-1.2deg) translateY(2px)}to{transform:rotate(1.2deg) translateY(0)}}
-@media(max-width:520px){.miffy-ears{width:70px;height:90px;right:4%;bottom:4%}}
+@media(max-width:520px){.miffy-ears{width:84px;height:101px;right:4%;bottom:2%}}
 .lang-switch{align-self:flex-start;display:inline-flex;align-items:center;gap:2px;background:rgba(7,48,74,.35);
  border:2px solid rgba(255,255,255,.75);border-radius:999px;padding:3px}
 .lang-switch button{margin:0;background:transparent;border:none;color:#fff;padding:6px 16px;min-height:38px;
@@ -82,13 +82,13 @@ section>*{max-width:920px;margin-left:auto;margin-right:auto}
 .wave-div{display:block;width:100%;height:56px;margin-bottom:-1px}
 h2{font-size:clamp(1.55rem,5.5vw,2.1rem);font-weight:900;line-height:1.35;margin:0 auto 8px;
  display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-h2::before{content:"";flex:0 0 auto;width:30px;height:36px;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 60'%3E%3Cpath d='M8,58 L8,20 C8,10 11,3 15,3 C19,3 22,10 22,20 L22,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M26,58 L26,20 C26,10 29,3 33,3 C37,3 40,10 40,20 L40,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+h2::before{content:"";flex:0 0 auto;width:34px;height:41px;
+ background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20120%27%3E%3Cg%20fill%3D%27%23ffffff%27%20stroke%3D%27%23111111%27%20stroke-width%3D%275%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M26%2C58%20L26%2C26%20C26%2C13%2031%2C4%2037%2C4%20C43%2C4%2048%2C13%2048%2C26%20L48%2C58%20Z%27%2F%3E%3Cpath%20d%3D%27M52%2C58%20L52%2C26%20C52%2C13%2057%2C4%2063%2C4%20C69%2C4%2074%2C13%2074%2C26%20L74%2C58%20Z%27%2F%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2782%27%20rx%3D%2734%27%20ry%3D%2730%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/contain no-repeat}
 h2 .day{color:#fff;font-size:.8rem;font-weight:900;letter-spacing:.14em;background:var(--lake);
  border:2.5px solid #07304a;border-radius:999px;padding:5px 14px;box-shadow:3px 3px 0 rgba(7,48,74,.8)}
 #stay h2 .day{background:#d98a1f}#day2 h2 .day{background:#2a7fbf}#tickets h2 .day{background:#e4572e}
 #back h2 .day{background:#3f9a4d}#check h2 .day{background:#6a5acd}
-.sub{color:var(--muted);margin:0 auto 22px;padding-left:42px;font-size:1rem}
+.sub{color:var(--muted);margin:0 auto 22px;padding-left:46px;font-size:1rem}
 /* floating islands, staggered */
 .card{position:relative;background:var(--paper);border:2.5px solid var(--deep);
  border-radius:38px 38px 38px 10px;padding:24px 24px;box-shadow:var(--shadow);margin-bottom:22px}
@@ -157,7 +157,7 @@ ul{margin:.4rem 0;padding-left:1.25rem}li{margin:.35rem 0}
 small{color:var(--muted)}
 footer{background:var(--band6);color:var(--muted);font-size:.92rem;text-align:center;padding:8px 20px 44px}
 footer::after{content:"";display:block;height:34px;margin:18px auto 0;max-width:240px;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 60'%3E%3Cpath d='M8,58 L8,20 C8,10 11,3 15,3 C19,3 22,10 22,20 L22,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M26,58 L26,20 C26,10 29,3 33,3 C37,3 40,10 40,20 L40,58 Z' fill='%23ffffff' stroke='%23111111' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E") center/auto 34px repeat-x}
+ background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20120%27%3E%3Cg%20fill%3D%27%23ffffff%27%20stroke%3D%27%23111111%27%20stroke-width%3D%275%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M26%2C58%20L26%2C26%20C26%2C13%2031%2C4%2037%2C4%20C43%2C4%2048%2C13%2048%2C26%20L48%2C58%20Z%27%2F%3E%3Cpath%20d%3D%27M52%2C58%20L52%2C26%20C52%2C13%2057%2C4%2063%2C4%20C69%2C4%2074%2C13%2074%2C26%20L74%2C58%20Z%27%2F%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2782%27%20rx%3D%2734%27%20ry%3D%2730%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/auto 34px repeat-x}
 .src li{word-break:break-word}.src a{text-decoration:none;border-bottom:2px dotted currentColor}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important}
@@ -167,9 +167,12 @@ footer::after{content:"";display:block;height:34px;margin:18px auto 0;max-width:
 </head>
 <body>
 <header class="hero">
-  <svg class="miffy-ears" aria-hidden="true" viewBox="0 0 88 112" focusable="false">
-    <path d="M20,112 L20,36 C20,18 25,5 32,5 C39,5 44,18 44,36 L44,112 Z" fill="#ffffff" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
-    <path d="M48,112 L48,36 C48,18 53,5 60,5 C67,5 72,18 72,36 L72,112 Z" fill="#ffffff" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <svg class="miffy-ears" aria-hidden="true" viewBox="0 0 100 120" focusable="false">
+    <g fill="#ffffff" stroke="#111111" stroke-width="4.5" stroke-linejoin="round">
+      <path d="M26,58 L26,26 C26,13 31,4 37,4 C43,4 48,13 48,26 L48,58 Z"/>
+      <path d="M52,58 L52,26 C52,13 57,4 63,4 C69,4 74,13 74,26 L74,58 Z"/>
+      <ellipse cx="50" cy="82" rx="34" ry="30"/>
+    </g>
   </svg>
 
   <div class="lang-switch" role="group" aria-label="語言 / 言語" data-i18n-aria="langSwitchAria">
