@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>琵琶湖大津兩天一夜｜12/28–12/29</title>
+<style>
+:root{--bg:#eef4f2;--paper:#fff;--ink:#17313a;--muted:#5c737c;--deep:#0d3b4c;--lake:#177e89;--lake2:#2a9d8f;--gold:#e9a13b;--gold-soft:#fdf0d7;--line:#d3e2de;--must:#b34724;--must-bg:#fbe7dd;--opt:#177e89;--opt-bg:#dff1f0;--warn-bg:#fff3d6;--shadow:0 10px 28px rgba(13,59,76,.10)}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1e26;--paper:#122e3a;--ink:#eaf4f4;--muted:#a7c0c4;--deep:#082633;--line:#274a56;--gold-soft:#3a2f18;--must-bg:#42241a;--opt-bg:#173f42;--warn-bg:#38300f;--shadow:0 10px 28px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Noto Sans JP","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.65}
+html[lang="ja"] body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans TC",system-ui,sans-serif}
+a{color:var(--lake)}@media(prefers-color-scheme:dark){a{color:#8fd8dc}}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px 56px}
+.hero{background:linear-gradient(180deg,#0a3346 0%,#12566b 58%,#2a9d8f 135%);color:#f2fbf8;border-radius:0 0 28px 28px;padding:30px 22px 54px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-52px;height:96px;background:radial-gradient(ellipse 70px 24px at 70px 32px,rgba(255,255,255,.22) 60%,transparent 61%),radial-gradient(ellipse 90px 28px at 230px 48px,rgba(255,255,255,.15) 60%,transparent 61%),radial-gradient(ellipse 80px 26px at 420px 34px,rgba(255,255,255,.18) 60%,transparent 61%),radial-gradient(ellipse 100px 30px at 640px 52px,rgba(255,255,255,.12) 60%,transparent 61%)}
+.lang-switch{position:relative;z-index:2;display:inline-flex;align-items:center;gap:2px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:3px}
+.lang-switch button{margin:0;background:transparent;border:none;color:#f2fbf8;padding:6px 14px;min-height:36px;border-radius:999px;font-size:.92rem;cursor:pointer}
+.lang-switch button[aria-pressed="true"]{background:#f2b64f;color:#0d3b4c}
+.hero .date{letter-spacing:.18em;font-size:.82rem;color:#ffd98a;font-weight:700;margin-top:16px}
+.hero h1{margin:.25rem 0 .4rem;font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.25}
+.hero p{margin:.2rem 0;max-width:38em;color:#e3f2ef}
+.hero .verified{margin-top:14px;display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,217,138,.55);border-radius:12px;padding:8px 12px;font-size:.88rem}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:700;border-radius:999px;padding:3px 11px;vertical-align:middle}
+.badge.must{background:var(--must-bg);color:var(--must)}
+.badge.opt{background:var(--opt-bg);color:var(--opt)}
+.badge.hard{background:var(--gold-soft);color:#96660f}
+@media(prefers-color-scheme:dark){.badge.hard{color:#ffd98a}}
+.badge.info{background:var(--paper);color:var(--muted);border:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);margin:14px -16px 0;padding:8px 16px;display:flex;gap:8px;flex-wrap:wrap}
+nav a{flex:0 0 auto;text-decoration:none;font-weight:700;font-size:.92rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:38px;display:inline-flex;align-items:center}
+section{margin-top:34px;scroll-margin-top:70px}
+h2{font-size:1.45rem;margin:0 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2 .day{color:var(--gold);font-size:.95rem;letter-spacing:.14em}
+.sub{color:var(--muted);margin:0 0 16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:1.12rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.card p{margin:.35rem 0}
+ul{margin:.4rem 0;padding-left:1.25rem}li{margin:.28rem 0}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}}
+.map{display:inline-flex;align-items:center;gap:6px;margin:10px 8px 0 0;text-decoration:none;font-weight:700;font-size:.9rem;border:1.5px solid var(--lake);color:var(--lake);border-radius:999px;padding:7px 14px;min-height:38px}
+.map::before{content:"◎"}
+.time{font-variant-numeric:tabular-nums;font-weight:800;color:var(--lake)}
+.alert{background:var(--warn-bg);border:1px solid var(--gold);border-radius:14px;padding:12px 16px;margin-bottom:14px}
+.unconfirmed{border-style:dashed}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:flex;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.tl li:last-child{border-bottom:none}
+.tl .t{flex:0 0 86px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--lake)}
+.tl .d{flex:1;min-width:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border:1.5px solid var(--lake);background:var(--paper);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:42px;font-weight:700;font-size:.95rem;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--lake);color:#fff}
+.route{display:none}.route.on{display:block}
+small{color:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:.9rem}
+.src li{word-break:break-word}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="lang-switch" role="group" aria-label="語言 / 言語" data-i18n-aria="langSwitchAria">
+    <button type="button" data-lang-btn="zh-Hant" aria-pressed="true">中文</button>
+    <span aria-hidden="true">｜</span>
+    <button type="button" data-lang-btn="ja" aria-pressed="false">日本語</button>
+  </div>
+  <div class="date" data-i18n="heroDate">2026 · 12/28（一）– 12/29（二）</div>
+  <h1 data-i18n="heroTitle">琵琶湖大津兩天一夜</h1>
+  <p data-i18n="heroIntro">大阪出發，湖邊住一晚。慢慢玩的選項池，只標硬性時間；重點先走，有時間再加。</p>
+  <p class="verified" data-i18n="heroVerified">資料查證：2026-12-26，官方來源優先；班次與現場狀況以當日公告為準。</p>
+</header>
+<div class="wrap">
+<div class="legend" aria-label="標示說明" data-i18n-aria="legendAria">
+  <span class="badge must" data-i18n="badgeMust">★ 重點</span>
+  <span class="badge opt" data-i18n="badgeOpt">有時間再去</span>
+  <span class="badge hard" data-i18n="badgeHard">⏰ 硬性時間</span>
+  <span class="badge info" data-i18n="badgeInfo">虛線框 = 未確認</span>
+</div>
+<nav aria-label="頁內導覽" data-i18n-aria="navAria">
+  <a href="#day1" data-i18n="navDay1">12/28 出發</a><a href="#stay" data-i18n="navStay">住宿・晚餐</a><a href="#day2" data-i18n="navDay2">12/29 選方向</a><a href="#tickets" data-i18n="navTickets">票券</a><a href="#back" data-i18n="navBack">回程</a><a href="#check" data-i18n="navCheck">未確認・來源</a>
+</nav>
+
+<section id="day1">
+  <h2 data-i18n="d1H2"><span class="day">DAY 1 · 12/28 週一</span>寄行李 → 大津 → 湖邊</h2>
+  <p class="sub" data-i18n="d1Sub">上午退房後先寄行李箱，輕裝搭 JR 去大津，下午湖邊慢慢逛。</p>
+  <div class="alert" data-i18n="d1Weather"><b>天氣 12/28：</b>晴天，最高約 8–9°C，降雨機率低；湖邊風大、體感冷，防風外套必備。日落約 16:52。</div>
+  <div class="card">
+    <h3 data-i18n="d1TlH3">⏰ 硬性時間軸（只有這幾點要守）</h3>
+    <ul class="tl">
+      <li><span class="t" data-i18n="tMorning">上午</span><span class="d"><span data-i18n="d1Tl1">退房後把行李箱寄到動物園前／新今宮旁的 <strong>DAIKOKU LOCKER（大黑）</strong>：大型 <strong>¥180／天</strong>，營業 <span class="time">6:00–21:30</span>（假日到 22:00）。</span><br>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=DAIKOKU+LOCKER+%E5%A4%A7%E9%98%AA%E5%B8%82%E8%A5%BF%E6%88%90%E5%8C%BA%E5%A4%AA%E5%AD%901-3-22" data-i18n="mapDaikoku">Google 地圖：DAIKOKU LOCKER</a></span></li>
+      <li><span class="t" data-i18n="tMove">移動</span><span class="d"><span data-i18n="d1Tl2"><strong>JR 新今宮站</strong>搭大阪環狀線（外回り、西九条・大阪方向）到<strong>大阪站</strong>轉乘，再搭琵琶湖線新快速／快速往米原方向到 <strong>JR 大津站</strong>。全程約 <strong>1 小時 5 分</strong>，單程 <strong>¥1,120</strong>，班次密集不用查時刻表，刷 IC 就好。</span><br>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=JR%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85" data-i18n="mapShinImamiya">Google 地圖：JR 新今宮駅</a>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=JR%E5%A4%A7%E6%B4%A5%E9%A7%85" data-i18n="mapOtsuStation">Google 地圖：JR 大津駅</a></span></li>
+      <li><span class="t">14:00–</span><span class="d"><span data-i18n="d1Tl3">JR 大津站<strong>北口出來過馬路對面</strong>搭免費接駁車，每小時 <span class="time">00 分・30 分</span>發車，約 10 分鐘到飯店；<strong>末班 21:00</strong>。座位有限、不能預約，提早一點去等。</span></span></li>
+      <li><span class="t">15:00</span><span class="d"><span data-i18n="d1Tl4"><span class="badge opt">有時間再去</span> <strong>密西根號遊船</strong>大津港 15:00 發、60 分鐘 ¥2,800（上午還有 9:40 的 60 分鐘、11:00／13:00 的 90 分鐘 ¥3,400）。飯店前的におの浜港只有 15 人以上團體預約才停靠，所以要搭得去<strong>大津港</strong>（京阪びわ湖浜大津站步行約 3 分鐘）。強風可能停航，現場看公告。</span><br>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B4%A5%E6%B8%AF+%E3%83%9F%E3%82%B7%E3%82%AC%E3%83%B3%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA" data-i18n="mapOtsuPort">Google 地圖：大津港</a></span></li>
+    </ul>
+    <p><small data-i18n="d1Note">下午不排死行程：湖岸散步、看日落（約 16:52）就很好。石山寺每月 28 日上午不開放參拜，所以這天不排石山寺。</small></p>
+  </div>
+</section>
+
+<section id="stay">
+  <h2 data-i18n="stayH2"><span class="day">STAY</span>びわ湖大津プリンスホテル</h2>
+  <p class="sub" data-i18n="staySub">全室湖景。入住 14:00–24:00、退房 11:00；提早到可先寄行李。</p>
+  <div class="grid two">
+    <div class="card">
+      <h3 data-i18n="stayH3a">注意事項</h3>
+      <ul>
+        <li data-i18n="stayLi1"><strong>沒有溫泉、沒有大浴場</strong>，泡澡在房間浴缸。</li>
+        <li data-i18n="stayLi2">早餐自助 7:00–10:00，大人 <strong>¥3,400</strong>；食量小可改去超市簡單買。</li>
+        <li data-i18n="stayLi3">步行 3–5 分鐘有超市 <strong>Valor</strong>，買水和零食方便。</li>
+        <li data-i18n="stayLi4">官方 LINE 好友第一次來館送迎賓飲料一杯，12/28 可用（除外期間是 12/21–25 與 12/31–1/3）。</li>
+        <li data-i18n="stayLi5">日出約 7:03，湖景房值得早起看一次。</li>
+      </ul>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%81%B3%E3%82%8F%E6%B9%96%E5%A4%A7%E6%B4%A5%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB" data-i18n="mapHotel">Google 地圖：びわ湖大津プリンスホテル</a>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%83%AD%E3%83%BC+%E5%A4%A7%E6%B4%A5+%E3%81%AB%E3%81%8A%E3%81%AE%E6%B5%9C" data-i18n="mapValor">Google 地圖：Valor 超市</a>
+    </div>
+    <div class="card">
+      <h3 data-i18n="dinnerH3">晚餐（簡單吃優先）</h3>
+      <ul>
+        <li data-i18n="dinnerLi1"><span class="badge must">★ 首選</span> 先在 <strong>JR 大津站附近</strong>簡單吃完再搭接駁，或去 Valor 買輕食回房間配湖景。</li>
+        <li data-i18n="dinnerLi2">飯店餐廳都在高樓層、價位高：自助餐ビオナ晚餐 ¥7,000 起（兩部制）、和食清水 ¥8,500 起、中華李芳 ¥7,000 起、法式 ¥12,800 起，晚餐多需預約，食量小不划算。</li>
+        <li data-i18n="dinnerLi3">想吃好一點又不想預約套餐：李芳有單點，17:30–21:00（最後點餐 20:30），週二公休，12/28 週一有開。</li>
+      </ul>
+      <p><small data-i18n="dinnerNote">餐廳營業與預約狀況以當日飯店公告為準。</small></p>
+    </div>
+  </div>
+</section>
+
+<section id="day2">
+  <h2 data-i18n="d2H2"><span class="day">DAY 2 · 12/29 週二</span>兩個方向，挑一個慢慢走</h2>
+  <p class="sub" data-i18n="d2Sub">退房 11:00 前。行李可先寄飯店櫃檯，或帶著走（京阪電車不擠）。天氣：多雲，最高約 10°C，降雨機率低，湖邊和山上風大。</p>
+  <div class="tabs" role="tablist" aria-label="12/29 路線" data-i18n-aria="tabsAria">
+    <button type="button" role="tab" aria-selected="true" data-route="routeA" data-i18n="tabA">A 坂本・比叡山方向</button>
+    <button type="button" role="tab" aria-selected="false" data-route="routeB" data-i18n="tabB">B 石山寺・三井寺方向</button>
+  </div>
+
+  <div class="route on" id="routeA">
+    <div class="card">
+      <h3 data-i18n="aH3"><span class="badge must">★ 首選</span> 日吉大社 ＋ 坂本纜車 ＋ 延暦寺東塔</h3>
+      <ul>
+        <li data-i18n="aLi1">京阪石山坂本線搭到<strong>坂本比叡山口站</strong>，步行約 10 分鐘到坂本纜車山下站；日吉大社就在附近。</li>
+        <li data-i18n="aLi2"><strong>日吉大社</strong> 9:00–16:00，入苑 ¥500。森林與溪流環繞，御朱印在這裡拿。</li>
+        <li data-i18n="aLi3"><strong>坂本纜車</strong>冬季（12–2 月）8:30–17:00，每小時 00 分・30 分發車，單程約 11 分鐘，來回 <strong>¥1,830</strong>。錯過一班要等 30 分鐘。</li>
+        <li data-i18n="aLi4"><strong>延暦寺東塔</strong> 9:00–16:00（受付至 15:45），¥1,000。根本中堂整修中、堂內不開放，不滅法燈移至萬拝堂反而看得更近。山上比平地冷很多，保暖要夠。</li>
+      </ul>
+      <p><small data-i18n="aNote">⏰ 硬限制：延暦寺受付 15:45、下山纜車末班 17:00、日吉大社 16:00。順序建議先上山、回程再逛日吉大社，或反過來但別把兩邊都壓到關門前。</small></p>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%90%89%E5%A4%A7%E7%A4%BE+%E5%A4%A7%E6%B4%A5" data-i18n="mapHiyoshi">Google 地圖：日吉大社</a>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%9D%82%E6%9C%AC%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB+%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E5%9D%82%E6%9C%AC%E9%A7%85" data-i18n="mapCable">Google 地圖：坂本纜車</a>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%AF%94%E5%8F%A1%E5%B1%B1%E5%BB%B6%E6%9A%A6%E5%AF%BA+%E6%9D%B1%E5%A1%94" data-i18n="mapEnryakuji">Google 地圖：延暦寺東塔</a>
+    </div>
+  </div>
+
+  <div class="route" id="routeB">
+    <div class="card">
+      <h3 data-i18n="bH3"><span class="badge opt">輕鬆版</span> 石山寺 ＋ 三井寺</h3>
+      <ul>
+        <li data-i18n="bLi1"><strong>石山寺</strong> 8:00–16:30（入山至 16:00），¥600。京阪石山坂本線終點石山寺站下車步行即到。紫式部與《源氏物語》的寺，御朱印有。</li>
+        <li data-i18n="bLi2"><strong>三井寺（園城寺）</strong> 9:00–16:30（受付至 16:00），入山大人 ¥800，御朱印 ¥500。京阪三井寺站下車步行約 10 分鐘，境內大、慢慢逛約 1.5 小時。</li>
+        <li data-i18n="bLi3">兩間都在同一條京阪線上，一張一日券來回剛好；不想趕就只挑一間，另一間留給下次。</li>
+      </ul>
+      <p><small data-i18n="bNote">⏰ 硬限制：石山寺入山 16:00、三井寺受付 16:00。</small></p>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B1%B1%E5%AF%BA+%E5%A4%A7%E6%B4%A5" data-i18n="mapIshiyama">Google 地圖：石山寺</a>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E5%AF%BA+%E5%9C%92%E5%9F%8E%E5%AF%BA+%E5%A4%A7%E6%B4%A5" data-i18n="mapMiidera">Google 地圖：三井寺</a>
+    </div>
+  </div>
+</section>
+
+<section id="tickets">
+  <h2 data-i18n="tkH2"><span class="day">TICKETS</span>票券：只買 ¥800 那張</h2>
+  <p class="sub" data-i18n="tkSub">琵琶湖沒有像伊勢志摩那種包山包海的票；只待大津一晚，買小張的就好。</p>
+  <div class="card">
+    <h3 data-i18n="tkH3">京阪大津線 湖都古都1日乗車券 <span class="badge hard">大人 ¥800</span></h3>
+    <ul>
+      <li data-i18n="tkLi1">京阪大津線（石山坂本線＋京津線）全線一天乗り放題，12/29 兩個方向都靠它。</li>
+      <li data-i18n="tkLi2">買法：在 <strong>びわ湖浜大津站</strong>等指定站，站員在的時間可買磁氣券；也可以先在網路「スルッとQRtto」買再到站換券。京都市營地下鐵區間不含。</li>
+      <li data-i18n="tkLi3">為什麼不買鉄道版ビワイチパス（¥3,500／2 天）：那是環湖跑彥根、長浜、近江八幡才回本，而且不含大阪～京都的 JR；這次只在大津周邊，用不到。</li>
+      <li data-i18n="tkLi4">JR 新今宮⇔大津刷 IC 單程 ¥1,120，不用另外買票。</li>
+    </ul>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%81%B3%E3%82%8F%E6%B9%96%E6%B5%9C%E5%A4%A7%E6%B4%A5%E9%A7%85" data-i18n="mapHamaotsu">Google 地圖：びわ湖浜大津駅</a>
+  </div>
+</section>
+
+<section id="back">
+  <h2 data-i18n="backH2"><span class="day">BACK · 12/29</span>回大阪取行李</h2>
+  <div class="card">
+    <ul>
+      <li data-i18n="backLi1">京阪搭回<strong>びわ湖浜大津站</strong>，步行約 15 分鐘到 JR 大津站；或飯店接駁車（每小時 15 分・45 分發車）直接到 JR 大津站。</li>
+      <li data-i18n="backLi2">JR 大津站搭新快速／快速往大阪方向，在<strong>大阪站</strong>轉環狀線（内回り）回<strong>新今宮站</strong>，約 1 小時 5 分，¥1,120。</li>
+      <li data-i18n="backLi3"><span class="badge hard">⏰ 硬限制</span> 大黑取行李要在 <strong>21:30 前</strong>（假日 22:00）；大黑 1/1–1/2 休業，別拖到那時才取。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="check">
+  <h2 data-i18n="checkH2"><span class="day">CHECK</span>未確認清單・來源</h2>
+  <div class="card unconfirmed">
+    <h3 data-i18n="uncH3">未確認（現場為準）</h3>
+    <ul>
+      <li data-i18n="uncLi1">密西根號當日是否停航（強風）、船上座位狀況。</li>
+      <li data-i18n="uncLi2">飯店餐廳 12/28 晚餐是否需要預約、當日空位。</li>
+      <li data-i18n="uncLi3">湖都古都券在びわ湖浜大津站的販售時間（站員配置時間內）。</li>
+      <li data-i18n="uncLi4">延暦寺山上積雪／路面狀況與纜車當日運行。</li>
+      <li data-i18n="uncLi5">天氣為 12/26 查的預報，出發前再看一次。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3 data-i18n="srcH3">來源</h3>
+    <ul class="src">
+      <li><a target="_blank" rel="noopener" href="https://www.princehotels.co.jp/otsu/faq/" data-i18n="srcHotel">びわ湖大津プリンスホテル FAQ（官方）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.princehotels.co.jp/otsu/informations/tabinaka/restaurant/" data-i18n="srcRest">飯店餐廳案内（官方）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.biwakokisen.co.jp/special/" data-i18n="srcMichigan">琵琶湖汽船 ミシガンクルーズ 料金・時刻表（官方）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://ja.daikoku-locker.com/baggage-storage" data-i18n="srcDaikoku">DAIKOKU LOCKER 手荷物預かり（官方）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://ekitan.com/transit/fare/sf-5021/st-5427" data-i18n="srcFare">駅探 大津⇔新今宮 運賃・所要時間</a></li>
+      <li><a target="_blank" rel="noopener" href="https://weather.com/jp/shiga/city/otsu/tenday" data-i18n="srcWeather">weather.com 大津 10 日預報</a></li>
+    </ul>
+  </div>
+</section>
+<footer data-i18n="footerNote">這份行程是選項池，不是時刻表。好玩就多待，只守硬性時間（關門、末班、取行李）就好。</footer>
+</div>
+<script>
+(function(){
+  var JA = {
+    langSwitchAria:'言語 / 語言', legendAria:'表示の説明', navAria:'ページ内ナビ', tabsAria:'12/29 ルート',
+    heroDate:'2026 · 12/28（月）– 12/29（火）',
+    heroTitle:'びわ湖大津 1泊2日',
+    heroIntro:'大阪から出発し、湖畔で1泊。ゆっくり回る候補リストで、決まった時刻だけを明記。まず大事な所から、時間があれば追加。',
+    heroVerified:'情報確認：2026-12-26、公式情報を優先。当日の運行・現場状況は当日の案内が優先。',
+    badgeMust:'★ おすすめ', badgeOpt:'時間があれば', badgeHard:'⏰ 決まった時刻', badgeInfo:'破線枠 = 未確認',
+    navDay1:'12/28 出発', navStay:'宿・夕食', navDay2:'12/29 方向を選ぶ', navTickets:'きっぷ', navBack:'帰り', navCheck:'未確認・出典',
+    d1H2:'<span class="day">DAY 1 · 12/28 月曜</span>荷物を預けて → 大津 → 湖畔',
+    d1Sub:'午前チェックアウト後、まずスーツケースを預けて身軽にJRで大津へ。午後は湖畔をゆっくり。',
+    d1Weather:'<b>天気 12/28：</b>晴れ、最高約8–9°C、雨の可能性は低い。湖畔は風が強く体感は寒いので防風ジャケット必須。日没は約16:52。',
+    d1TlH3:'⏰ 決まった時刻（守るのはここだけ）',
+    tMorning:'午前', tMove:'移動',
+    d1Tl1:'チェックアウト後、スーツケースを動物園前／新今宮そばの <strong>DAIKOKU LOCKER（ダイコク）</strong> へ：大型 <strong>¥180／日</strong>、営業 <span class="time">6:00–21:30</span>（土日祝は22:00まで）。',
+    mapDaikoku:'Googleマップ：DAIKOKU LOCKER',
+    d1Tl2:'<strong>JR新今宮駅</strong>から大阪環状線（外回り・西九条／大阪方面）で<strong>大阪駅</strong>へ乗り換え、琵琶湖線の新快速／快速（米原方面）で <strong>JR大津駅</strong> へ。全体で約 <strong>1時間5分</strong>、片道 <strong>¥1,120</strong>。本数が多いので時刻表は不要、ICでそのまま。',
+    mapShinImamiya:'Googleマップ：JR新今宮駅', mapOtsuStation:'Googleマップ：JR大津駅',
+    d1Tl3:'JR大津駅<strong>北口を出て道路の向かい側</strong>から無料シャトルバス。毎時 <span class="time">00分・30分</span> 発、約10分でホテルへ。<strong>最終は21:00</strong>。座席に限りがあり予約不可、少し早めに並ぶ。',
+    d1Tl4:'<span class="badge opt">時間があれば</span> <strong>ミシガンクルーズ</strong>大津港15:00発・60分 ¥2,800（午前は9:40の60分、11:00／13:00の90分 ¥3,400）。ホテル前のにおの浜港は15名以上の団体予約がある場合のみ寄港するので、乗るなら<strong>大津港</strong>へ（京阪びわ湖浜大津駅から徒歩約3分）。強風で運休の場合あり、当日の案内を確認。',
+    mapOtsuPort:'Googleマップ：大津港',
+    d1Note:'午後は予定を詰めない：湖岸を散歩して日没（約16:52）を見るだけで十分。石山寺は毎月28日の午前は拝観できないので、この日は入れない。',
+    stayH2:'<span class="day">STAY</span>びわ湖大津プリンスホテル',
+    staySub:'全室レイクビュー。チェックイン14:00–24:00、チェックアウト11:00。早めに着いたら荷物だけ先に預けられる。',
+    stayH3a:'注意事項',
+    stayLi1:'<strong>温泉・大浴場はない</strong>。入浴は客室の浴槽で。',
+    stayLi2:'朝食ビュッフェ 7:00–10:00、大人 <strong>¥3,400</strong>。少食ならスーパーで軽く買う手も。',
+    stayLi3:'徒歩3–5分にスーパー <strong>Valor（バロー）</strong>。水や軽食の買い出しに便利。',
+    stayLi4:'公式LINE友だちの初回来館特典でウェルカムドリンク1杯。12/28は対象（対象外は12/21–25と12/31–1/3）。',
+    stayLi5:'日の出は約7:03。レイクビューの部屋から一度は見たい。',
+    mapHotel:'Googleマップ：びわ湖大津プリンスホテル', mapValor:'Googleマップ：Valor（バロー）',
+    dinnerH3:'夕食（軽く済ませる優先）',
+    dinnerLi1:'<span class="badge must">★ おすすめ</span> 先に <strong>JR大津駅周辺</strong>で軽く食べてからシャトルに乗るか、Valorで軽食を買って部屋で湖を見ながら。',
+    dinnerLi2:'ホテルのレストランは高層階で価格帯も高め：ビュッフェ「ビオナ」夕食¥7,000〜（2部制）、和食「清水」¥8,500〜、中華「李芳」¥7,000〜、フレンチ¥12,800〜。夕食は予約が必要なことが多く、少食には割高。',
+    dinnerLi3:'少し良いものをコース予約なしでなら「李芳」の一品料理。17:30–21:00（L.O.20:30）、火曜定休で12/28（月）は営業。',
+    dinnerNote:'レストランの営業・予約状況は当日のホテル案内が優先。',
+    d2H2:'<span class="day">DAY 2 · 12/29 火曜</span>2つの方向、どちらか1つをゆっくり',
+    d2Sub:'チェックアウトは11:00まで。荷物はホテルに預けるか持って歩く（京阪は混まない）。天気：曇り、最高約10°C、雨の可能性は低い。湖畔と山上は風が強い。',
+    tabA:'A 坂本・比叡山方面', tabB:'B 石山寺・三井寺方面',
+    aH3:'<span class="badge must">★ おすすめ</span> 日吉大社 ＋ 坂本ケーブル ＋ 延暦寺東塔',
+    aLi1:'京阪石山坂本線で<strong>坂本比叡山口駅</strong>へ。徒歩約10分で坂本ケーブルの山麓駅、日吉大社もすぐ近く。',
+    aLi2:'<strong>日吉大社</strong> 9:00–16:00、入苑¥500。森と清流に囲まれ、御朱印はここで。',
+    aLi3:'<strong>坂本ケーブル</strong>冬期（12–2月）8:30–17:00、毎時00分・30分発、片道約11分、往復 <strong>¥1,830</strong>。1本逃すと30分待ち。',
+    aLi4:'<strong>延暦寺東塔</strong> 9:00–16:00（受付は15:45まで）、¥1,000。根本中堂は改修中で堂内拝観停止、不滅の法灯は萬拝堂へ移され、かえって近くで拝める。山上は平地よりかなり寒いので防寒を十分に。',
+    aNote:'⏰ 決まった時刻：延暦寺受付15:45、下りケーブル最終17:00、日吉大社16:00。先に山へ上がって帰りに日吉大社、が無難。逆でもよいが、両方を閉門直前に寄せない。',
+    mapHiyoshi:'Googleマップ：日吉大社', mapCable:'Googleマップ：坂本ケーブル', mapEnryakuji:'Googleマップ：延暦寺東塔',
+    bH3:'<span class="badge opt">軽め</span> 石山寺 ＋ 三井寺',
+    bLi1:'<strong>石山寺</strong> 8:00–16:30（入山は16:00まで）、¥600。京阪石山坂本線の終点・石山寺駅から徒歩すぐ。紫式部と『源氏物語』の寺、御朱印あり。',
+    bLi2:'<strong>三井寺（園城寺）</strong> 9:00–16:30（受付は16:00まで）、入山 大人¥800、御朱印¥500。京阪三井寺駅から徒歩約10分。境内が広く、ゆっくり約1.5時間。',
+    bLi3:'どちらも同じ京阪沿線で、1日乗車券の往復にちょうどよい。急ぎたくなければ1つだけ選んで、もう1つは次回へ。',
+    bNote:'⏰ 決まった時刻：石山寺の入山16:00、三井寺の受付16:00。',
+    mapIshiyama:'Googleマップ：石山寺', mapMiidera:'Googleマップ：三井寺',
+    tkH2:'<span class="day">TICKETS</span>きっぷ：¥800の1枚で十分',
+    tkSub:'びわ湖には伊勢志摩のような全部入りパスはない。大津に1泊だけなら小さい方で十分。',
+    tkH3:'京阪大津線 湖都古都1日乗車券 <span class="badge hard">大人 ¥800</span>',
+    tkLi1:'京阪大津線（石山坂本線＋京津線）全線が1日乗り放題。12/29のどちらの方向もこれで回れる。',
+    tkLi2:'買い方：<strong>びわ湖浜大津駅</strong>などの指定駅で、駅係員のいる時間に磁気券を購入。ネット「スルッとQRtto」で買って駅で引き換える方法もある。京都市営地下鉄の区間は含まれない。',
+    tkLi3:'鉄道版ビワイチパス（¥3,500／2日）を買わない理由：彦根・長浜・近江八幡まで環湖して初めて元が取れる上、大阪〜京都のJRは含まれない。今回は大津周辺だけなので不要。',
+    tkLi4:'JR新今宮⇔大津はICで片道¥1,120。別途きっぷは不要。',
+    mapHamaotsu:'Googleマップ：びわ湖浜大津駅',
+    backH2:'<span class="day">BACK · 12/29</span>大阪へ戻って荷物を受け取る',
+    backLi1:'京阪で<strong>びわ湖浜大津駅</strong>へ戻り、JR大津駅まで徒歩約15分。またはホテルのシャトルバス（毎時15分・45分発）でJR大津駅へ直行。',
+    backLi2:'JR大津駅から新快速／快速で大阪方面へ、<strong>大阪駅</strong>で環状線（内回り）に乗り換えて<strong>新今宮駅</strong>へ。約1時間5分、¥1,120。',
+    backLi3:'<span class="badge hard">⏰ 決まった時刻</span> ダイコクでの受け取りは <strong>21:30まで</strong>（土日祝は22:00）。ダイコクは1/1–1/2休業なので、それまで引っ張らない。',
+    checkH2:'<span class="day">CHECK</span>未確認リスト・出典',
+    uncH3:'未確認（現場が優先）',
+    uncLi1:'ミシガンクルーズ当日の運航可否（強風）と座席状況。',
+    uncLi2:'ホテルレストラン12/28夕食の予約要否と当日の空席。',
+    uncLi3:'湖都古都1日乗車券のびわ湖浜大津駅での発売時間（駅係員配置時間内）。',
+    uncLi4:'延暦寺山上の積雪・路面状況とケーブル当日の運行。',
+    uncLi5:'天気は12/26時点の予報。出発前にもう一度確認を。',
+    srcH3:'出典',
+    srcHotel:'びわ湖大津プリンスホテル FAQ（公式）',
+    srcRest:'ホテル レストラン案内（公式）',
+    srcMichigan:'琵琶湖汽船 ミシガンクルーズ 料金・時刻表（公式）',
+    srcDaikoku:'DAIKOKU LOCKER 手荷物預かり（公式）',
+    srcFare:'駅探 大津⇔新今宮 運賃・所要時間',
+    srcWeather:'weather.com 大津 10日間予報',
+    footerNote:'この旅程は候補リストで、時間割ではない。楽しければ長く滞在し、決まった時刻（閉門、最終便、荷物の受け取り）だけ守ればよい。'
+  };
+  var TITLES = {'zh-Hant':'琵琶湖大津兩天一夜｜12/28–12/29','ja':'びわ湖大津 1泊2日｜12/28–12/29'};
+  var STORAGE_KEY = 'biwa-otsu-lang';
+  var i18nEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
+  i18nEls.forEach(function(el){ el._zhHtml = el.innerHTML; });
+  var ariaEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n-aria]'));
+  ariaEls.forEach(function(el){ el._zhAria = el.getAttribute('aria-label'); });
+  var langBtns = Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]'));
+  function applyLang(lang){
+    var current = (lang === 'ja') ? 'ja' : 'zh-Hant';
+    document.documentElement.lang = current;
+    document.title = TITLES[current];
+    i18nEls.forEach(function(el){
+      var key = el.getAttribute('data-i18n');
+      el.innerHTML = (current === 'ja' && JA[key] !== undefined) ? JA[key] : el._zhHtml;
+    });
+    ariaEls.forEach(function(el){
+      var key = el.getAttribute('data-i18n-aria');
+      el.setAttribute('aria-label', (current === 'ja' && JA[key] !== undefined) ? JA[key] : el._zhAria);
+    });
+    langBtns.forEach(function(btn){
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-lang-btn') === current ? 'true' : 'false');
+    });
+  }
+  function detectLang(){
+    var stored = null;
+    try { stored = window.localStorage.getItem(STORAGE_KEY); } catch(e) { stored = null; }
+    if (stored === 'ja' || stored === 'zh-Hant') return stored;
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+    var first = String(langs[0] || '').toLowerCase();
+    if (first.indexOf('ja') === 0) return 'ja';
+    if (first.indexOf('zh') === 0) return 'zh-Hant';
+    return 'zh-Hant';
+  }
+  langBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var lang = btn.getAttribute('data-lang-btn');
+      applyLang(lang);
+      try { window.localStorage.setItem(STORAGE_KEY, lang); } catch(e) {}
+    });
+  });
+  applyLang(detectLang());
+  var tabs = document.querySelectorAll('.tabs [data-route]');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected','false'); });
+      tab.setAttribute('aria-selected','true');
+      document.querySelectorAll('.route').forEach(function(r){ r.classList.remove('on'); });
+      document.getElementById(tab.getAttribute('data-route')).classList.add('on');
+    });
+  });
+})();
+</script>
+</body>
+</html>
